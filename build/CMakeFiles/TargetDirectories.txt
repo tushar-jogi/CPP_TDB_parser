@@ -1,0 +1,3 @@
+/home/tjogi/CPP_tdb_parser/build/CMakeFiles/tdbparser.dir
+/home/tjogi/CPP_tdb_parser/build/CMakeFiles/edit_cache.dir
+/home/tjogi/CPP_tdb_parser/build/CMakeFiles/rebuild_cache.dir

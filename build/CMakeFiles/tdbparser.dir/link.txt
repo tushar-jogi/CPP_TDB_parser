@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tdbparser.dir/src/ChemicalFormulaParser.cpp.o CMakeFiles/tdbparser.dir/src/ExpressionParser.cpp.o CMakeFiles/tdbparser.dir/src/TDBKeywords.cpp.o CMakeFiles/tdbparser.dir/src/TDBParser.cpp.o CMakeFiles/tdbparser.dir/src/main.cpp.o -o tdbparser 
